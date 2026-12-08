@@ -1,0 +1,15 @@
+../Core/Src/main.c:76:5:main	48	static
+../Core/Src/main.c:146:6:SystemClock_Config	72	static
+../Core/Src/main.c:186:13:MX_CAN_Init	8	static
+../Core/Src/main.c:223:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:257:6:CAN_Receive_Message	8	static
+../Core/Src/main.c:280:6:Time_Base	8	static
+../Core/Src/main.c:315:6:TB_1ms	4	static
+../Core/Src/main.c:319:6:TB_5ms	4	static
+../Core/Src/main.c:323:6:TB_10ms	4	static
+../Core/Src/main.c:327:6:TB_50ms	4	static
+../Core/Src/main.c:331:6:TB_100ms	4	static
+../Core/Src/main.c:335:6:TB_200ms	4	static
+../Core/Src/main.c:339:6:TB_500ms	4	static
+../Core/Src/main.c:343:6:TB_1000ms	4	static
+../Core/Src/main.c:353:6:Error_Handler	4	static,ignoring_inline_asm
